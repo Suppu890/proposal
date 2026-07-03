@@ -134,7 +134,6 @@
 </head>
 <body>
 
-    <!-- SCREEN 1: The Proposal Form -->
     <div class="container" id="proposalContainer">
         <h1>Will you marry me 💞?</h1>
         <h2>Kratika (kritu) 💞</h2>
@@ -146,18 +145,16 @@
         </div>
     </div>
 
-    <!-- SCREEN 2: The Success Screen -->
     <div class="container hidden" id="successContainer">
         <div class="success-title">Yay! I knew you'd say YES!</div>
         <div class="heart-icon">❤️</div>
         
         <div class="success-message">
-            You just made me the happiest person alive! I love you so much and I can't wait for everything came next for us. 💞
+            You just made me the happiest person alive! I love you so much and I can't wait for everything that comes next for us. 💞
         </div>
         <div class="signature">~Prashant</div>
         
         <div class="video-wrapper">
-            <!-- Updated to play your video file directly -->
             <video id="memeVideo" class="meme-video" loop playsinline>
                 <source src="video.mp4" type="video/mp4">
                 Your browser does not support the video tag.
@@ -187,7 +184,7 @@
             proposalContainer.classList.add('hidden');
             successContainer.classList.remove('hidden');
             
-            // Starts playing the original video file with audio
+            // Starts playing your uploaded video file
             memeVideo.play().catch(error => {
                 console.log("Playback interaction handler restriction:", error);
             });
