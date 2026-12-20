@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--pink:#ffb3d2;--gold:#ffd36e;--ink:#fff8ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 20%,#633276 0%,#3c1c5d 43%,#1b1239 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 80px,#fff,transparent),radial-gradient(1.5px 1.5px at 150px 170px,#ffd5ed,transparent),radial-gradient(1px 1px at 230px 40px,#fff,transparent);background-size:260px 220px}
+.stars:after{content:"✦       ·       ✧          ·       ✦       ·       ✧";position:fixed;top:13%;left:4%;right:4%;color:#ffd8ef;opacity:.35;letter-spacing:2.2rem;pointer-events:none}
+.app{position:relative;width:min(100% - 32px,650px);min-height:100vh;margin:auto;padding:26px 0 20px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.top-pill{font-size:10px;letter-spacing:2px;border:1px solid #ffffff35;border-radius:30px;padding:9px 17px;background:#ffffff0b;color:#ffe0f0}
+.screen{display:none;width:100%;flex:1;min-height:650px;align-items:center;justify-content:center;flex-direction:column;padding:36px 10px 24px;animation:appear .55s ease}
+.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);font-weight:700;margin:0 0 18px}
+h1,h2{font-family:'Playfair Display',serif;line-height:1.12;margin:0;text-shadow:0 4px 25px #160b35aa}
+h1{font-size:clamp(38px,8vw,62px)}h2{font-size:clamp(29px,6vw,42px)}
+.name{color:var(--pink);font-style:italic}
+.subtitle{color:#e4d4ed;font-size:14px;line-height:1.7;max-width:420px;margin:17px auto 22px}
+.cake-wrap{position:relative;margin:12px 0 24px}
+.cake-emoji{font-size:clamp(100px,23vw,145px);filter:drop-shadow(0 14px 22px #13082077);animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(2deg)}}
+.sparkle{position:absolute;color:var(--gold);font-size:25px}.s1{top:8%;left:-30%}.s2{top:38%;right:-35%}.s3{bottom:5%;left:100%}
+.primary{border:0;border-radius:30px;padding:14px 25px;background:linear-gradient(100deg,#ff9fc9,#ffc1d8);color:#482047;font-weight:700;font-size:14px;box-shadow:0 8px 25px #ff9fc933;cursor:pointer;transition:.2s}
+.primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px #ff9fc955}.primary span{margin-left:12px}
+.tiny{font-size:11px;color:#cbb8dc;margin-top:20px}
+.balloons{width:min(100%,430px);display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:35px 0 22px}
+.balloon{font-size:clamp(40px,10vw,66px);border:0;background:none;cursor:pointer;filter:drop-shadow(0 8px 12px #12082077);transition:transform .2s}
+.balloon:hover{transform:translateY(-9px) rotate(8deg)}.balloon.popped{opacity:.2;transform:scale(.2);pointer-events:none}
+.message{font-size:13px;color:#ffe2f1;min-height:22px;max-width:390px;line-height:1.6;margin:0 0 18px}
+.hidden{display:none}
+.envelope{position:relative;border:0;background:none;width:190px;height:145px;margin:35px auto 10px;cursor:pointer;filter:drop-shadow(0 12px 20px #12082066);transition:transform .25s}
+.envelope:hover{transform:translateY(-6px) scale(1.03)}
+.envelope-back{position:absolute;inset:12px 0 0;background:#f8d7a4;border-radius:8px}
+.letter-icon{position:absolute;z-index:1;font-size:80px;left:55px;top:12px;transition:transform .5s}
+.envelope-front{position:absolute;inset:50px 0 0;background:#f3a9bd;clip-path:polygon(0 0,50% 65%,100% 0,100% 100%,0 100%);border-radius:0 0 8px 8px}
+.letter-card{width:min(100%,470px);text-align:left;background:#fff5df;color:#59405a;border-radius:9px;padding:25px 26px;margin:25px 0 24px;box-shadow:0 18px 50px #10091f66;line-height:1.75;font-family:Georgia,serif;font-size:14px;transform:rotate(-.5deg)}
+.letter-card p{margin:0 0 14px}.letter-card .signoff{margin-top:22px}
+.final-icon{font-size:90px;margin-bottom:20px;filter:drop-shadow(0 10px 20px #12082077)}
+.final-hearts{font-size:25px;letter-spacing:12px;color:var(--pink);margin:15px 0 28px}
+footer{font-size:9px;letter-spacing:3px;color:#bda8d0;padding:10px}footer span{color:#ff9fc9}
+@media(max-width:480px){.screen{min-height:calc(100vh - 100px);padding-top:25px}.balloons{gap:3px}.letter-card{padding:20px;font-size:13px}.top-pill{font-size:9px}}
