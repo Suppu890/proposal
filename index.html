@@ -1,241 +1,277 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#32134f">
-  <title>Happy Birthday Raj Devda!</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Raj! 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <div class="stars" aria-hidden="true"></div>
+    <!-- =================================
+         SCREEN 1: WELCOME
+    ================================== -->
 
-  <main class="app">
+    <section id="welcome" class="screen active">
 
-    <div class="top-pill">
-      ✦ A SPECIAL SURPRISE FOR RAJ ✦
-    </div>
+        <div class="welcome-content">
 
-    <!-- SCREEN 1: WELCOME -->
+            <div class="sparkle">✨ 🎉 ✨</div>
 
-    <section class="screen active" id="welcome">
+            <p class="small-heading">
+                A SPECIAL SURPRISE FOR
+            </p>
 
-      <p class="eyebrow">A DAY TO CELEBRATE YOU</p>
+            <h1>
+                Raj <span>Devda</span>
+            </h1>
 
-      <h1>
-        Happy Birthday,<br>
-        <span class="name">Raj Devda</span>! 🎂
-      </h1>
+            <h2>Happy Birthday! 🎂</h2>
 
-      <p class="subtitle">
-        To my amazing little brother —
-        today, this little surprise is all yours!
-      </p>
+            <p class="welcome-message">
+                Today is all about you, little brother!
+                I've prepared something special just for you.
+            </p>
 
-      <div class="cake-wrap">
-        <div class="cake-emoji">🎂</div>
-        <div class="sparkle s1">✦</div>
-        <div class="sparkle s2">✧</div>
-        <div class="sparkle s3">✦</div>
-      </div>
+            <div class="cake">
+                🎂
+            </div>
 
-      <button class="primary" data-next="surprise">
-        Open your surprise <span>→</span>
-      </button>
+            <button class="primary" data-next="surprise">
+                Open Your Surprise 🎁
+            </button>
 
-      <p class="tiny">
-        Make a big birthday wish, Raj! ✨
-      </p>
+            <p class="bottom-note">
+                Made with love by your big brother ❤️
+            </p>
 
-    </section>
-
-
-    <!-- SCREEN 2: POP THE BALLOONS -->
-
-    <section class="screen" id="surprise">
-
-      <p class="eyebrow">
-        ROUND 1 · BIRTHDAY CHALLENGE
-      </p>
-
-      <h2>Pop the balloons, Raj! 🎈</h2>
-
-      <p class="subtitle">
-        Four balloons. Four messages from your big brother.
-        Tap each one!
-      </p>
-
-      <div class="balloons" id="balloons">
-
-        <button class="balloon b1"
-          data-message="You bring so much fun and laughter into our family. Never lose that smile! 😄">
-          🎈
-        </button>
-
-        <button class="balloon b2"
-          data-message="Keep dreaming big, Raj. I know you can do amazing things. 🚀">
-          🎈
-        </button>
-
-        <button class="balloon b3"
-          data-message="No matter how much you grow, you'll always be my little brother. ❤️">
-          🎈
-        </button>
-
-        <button class="balloon b4"
-          data-message="Here's to more games, jokes, adventures and unforgettable memories together! 🥳">
-          🎈
-        </button>
-
-      </div>
-
-      <p class="message" id="balloonMessage" aria-live="polite">
-        Tap all four balloons to unlock your next surprise.
-      </p>
-
-      <button class="primary hidden" id="toEnvelope">
-        Read your birthday letter <span>→</span>
-      </button>
+        </div>
 
     </section>
 
 
-    <!-- SCREEN 3: ENVELOPE -->
+    <!-- =================================
+         SCREEN 2: BALLOON SURPRISE
+    ================================== -->
 
-    <section class="screen" id="envelope">
+    <section id="surprise" class="screen">
 
-      <p class="eyebrow">
-        ROUND 2 · A LETTER FOR MY BROTHER
-      </p>
+        <div class="surprise-content">
 
-      <h2>A little message from me to you…</h2>
+            <p class="small-heading">
+                LET'S CELEBRATE!
+            </p>
 
-      <p class="subtitle">
-        There's something special inside.
-        Tap the envelope to open it.
-      </p>
+            <h1>
+                Hey Raj! 🎈
+            </h1>
 
-      <button class="envelope" id="openLetter"
-        aria-label="Open birthday letter">
+            <h2>Pop the balloons!</h2>
 
-        <span class="envelope-back"></span>
-        <span class="letter-icon">💌</span>
-        <span class="envelope-front"></span>
+            <p class="instruction">
+                Click each balloon to reveal a special message.
+            </p>
 
-      </button>
+            <div class="balloon-container">
 
-      <p class="tiny">
-        Sealed with brotherly love ♡
-      </p>
+                <div class="balloon balloon-one"
+                     data-message="You bring so much fun and laughter into our family. Never lose that smile! 😄">
+                    🎈
+                </div>
 
-    </section>
+                <div class="balloon balloon-two"
+                     data-message="Keep dreaming big, Raj. I know you can do amazing things. 🚀">
+                    🎈
+                </div>
 
+                <div class="balloon balloon-three"
+                     data-message="No matter how much you grow, you'll always be my little brother. ❤️">
+                    🎈
+                </div>
 
-    <!-- SCREEN 4: PERSONAL LETTER -->
+                <div class="balloon balloon-four"
+                     data-message="Here's to more games, jokes, adventures and unforgettable memories together! 🥳">
+                    🎈
+                </div>
 
-    <section class="screen" id="letter">
+            </div>
 
-      <p class="eyebrow">
-        FROM YOUR BIG BROTHER · WITH LOVE
-      </p>
+            <div id="balloonMessage" class="balloon-message">
+                Your special messages will appear here!
+            </div>
 
-      <h2>Dear Raj, ❤️</h2>
+            <button id="toEnvelope" class="primary hidden">
+                Continue to Your Letter 💌
+            </button>
 
-      <article class="letter-card">
-
-        <p>
-          Happy Birthday, Raj Devda! 🎂
-        </p>
-
-        <p>
-          I may not say it every day, but I'm really lucky
-          to have you as my younger brother.
-          You make our family happier with your jokes,
-          your energy and your own special way of doing things.
-        </p>
-
-        <p>
-          Keep smiling, keep learning, keep exploring
-          and never be afraid to chase your dreams.
-          I hope this new year of your life brings you
-          confidence, good health, success, great friends
-          and countless happy moments.
-        </p>
-
-        <p>
-          We may argue sometimes, tease each other
-          and have our silly fights, but remember this:
-          I'll always be there for you, cheering you on
-          and supporting you whenever you need me.
-        </p>
-
-        <p>
-          Enjoy your day to the fullest, little champ.
-          You deserve all the happiness in the world!
-        </p>
-
-        <p class="signoff">
-          With lots of love,<br>
-          <strong>Your big brother 🤗</strong>
-        </p>
-
-      </article>
-
-      <button class="primary" data-next="final">
-        One last surprise <span>→</span>
-      </button>
+        </div>
 
     </section>
 
 
-    <!-- SCREEN 5: FINAL BIRTHDAY WISH -->
+    <!-- =================================
+         SCREEN 3: ENVELOPE
+    ================================== -->
 
-    <section class="screen" id="final">
+    <section id="envelope" class="screen">
 
-      <div class="final-icon">🎁</div>
+        <div class="envelope-content">
 
-      <p class="eyebrow">
-        HAPPY BIRTHDAY, RAJ!
-      </p>
+            <p class="small-heading">
+                ONE MORE THING...
+            </p>
 
-      <h2>Keep shining, little champ!</h2>
+            <h1>
+                A Letter For You 💌
+            </h1>
 
-      <p class="subtitle">
-        May your days be full of laughter,
-        your dreams keep getting bigger,
-        and your life be filled with amazing adventures.
+            <p class="instruction">
+                I've written something from my heart.
+                Tap the envelope to open it.
+            </p>
 
-        Proud to be your big brother. ❤️
-      </p>
+            <div id="openLetter" class="envelope">
 
-      <div class="final-hearts">
-        ♡ ✦ ♡ ✦ ♡
-      </div>
+                <div class="letter-icon">
+                    💌
+                </div>
 
-      <p class="final-wish">
-        Lots of love, Raj.
-        Have the best birthday ever! 🎉
-      </p>
+            </div>
 
-      <button class="primary" id="replay">
-        Relive your surprise ↻
-      </button>
+            <p class="bottom-note">
+                A little message from your big brother ❤️
+            </p>
+
+        </div>
 
     </section>
 
 
-    <!-- FOOTER -->
+    <!-- =================================
+         SCREEN 4: BIRTHDAY LETTER
+    ================================== -->
 
-    <footer>
-      MADE WITH <span>♥</span> FOR RAJ DEVDA
-    </footer>
+    <section id="letter" class="screen">
 
-  </main>
+        <div class="letter-content">
 
-  <script src="script.js"></script>
+            <div class="letter-card">
+
+                <div class="letter-decoration">
+                    ❤️
+                </div>
+
+                <h1>
+                    Dear Raj,
+                </h1>
+
+                <p>
+                    Happy Birthday, little brother! 🎂
+                </p>
+
+                <p>
+                    I don't always say it, but having you as my
+                    younger brother is one of the best things
+                    in my life.
+                </p>
+
+                <p>
+                    From our silly fights and jokes to all the
+                    memories we share, every moment with you
+                    is special.
+                </p>
+
+                <p>
+                    I hope you achieve everything you dream of.
+                    Keep smiling, keep learning, keep growing,
+                    and never stop being yourself.
+                </p>
+
+                <p>
+                    Remember, no matter what happens, I'll
+                    always be there to support you, guide you,
+                    and sometimes annoy you too! 😂
+                </p>
+
+                <p>
+                    You are not just my younger brother;
+                    you are my forever friend.
+                </p>
+
+                <h2>
+                    With lots of love,
+                </h2>
+
+                <h3>
+                    Your Big Brother ❤️
+                </h3>
+
+            </div>
+
+            <button class="primary" data-next="final">
+                One Last Surprise ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCREEN 5: FINAL WISHES
+    ================================== -->
+
+    <section id="final" class="screen">
+
+        <div class="final-content">
+
+            <div class="final-icon">
+                🎉🎂🎉
+            </div>
+
+            <p class="small-heading">
+                THIS IS YOUR DAY!
+            </p>
+
+            <h1>
+                Happy Birthday,
+                <span>Raj!</span>
+            </h1>
+
+            <h2>
+                Keep Smiling. Keep Shining. ✨
+            </h2>
+
+            <p class="final-message">
+                May your life be filled with happiness,
+                success, good health, and countless
+                unforgettable memories.
+            </p>
+
+            <p class="big-brother-message">
+                Proud to be your big brother. ❤️
+            </p>
+
+            <button id="replay" class="primary">
+                Watch Again 🔁
+            </button>
+
+            <p class="bottom-note">
+                Forever your partner in crime! 😎
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
 
 </body>
 </html>
