@@ -1,194 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Dear Wifey?</title>
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: 'Georgia', serif;
-            background: linear-gradient(180deg, #ffaa00 0%, #ff6a00 100%); 
-            overflow: hidden;
-            color: #fff;
-            text-align: center;
-        }
-
-        .container {
-            max-width: 400px;
-            padding: 25px;
-            z-index: 10;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            border-radius: 30px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-        }
-
-        h1 {
-            font-size: 2.2rem;
-            margin-bottom: 10px;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
-        }
-
-        h2 {
-            font-size: 1.6rem;
-            font-weight: normal;
-            margin-bottom: 35px;
-            opacity: 0.95;
-        }
-
-        .btn-container {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            position: relative;
-            height: 80px;
-            width: 100%;
-            align-items: center;
-        }
-
-        button {
-            padding: 12px 35px;
-            font-size: 1.1rem;
-            font-weight: bold;
-            border: none;
-            border-radius: 25px;
-            cursor: pointer;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-            transition: all 0.2s ease;
-        }
-
-        #yesBtn {
-            background-color: #fff;
-            color: #ff6a00;
-        }
-
-        #noBtn {
-            background-color: #ff4b5c;
-            color: #fff;
-            position: absolute;
-        }
-
-        .hidden {
-            display: none !important;
-        }
-
-        .success-title {
-            font-size: 2rem;
-            font-weight: bold;
-            margin-bottom: 5px;
-        }
-
-        .heart-icon {
-            font-size: 2rem;
-            margin-bottom: 15px;
-            animation: pulse 1.5s infinite;
-        }
-
-        @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.2); }
-            100% { transform: scale(1); }
-        }
-
-        .success-message {
-            font-size: 1.05rem;
-            line-height: 1.6;
-            margin-bottom: 20px;
-            padding: 0 10px;
-            opacity: 0.95;
-        }
-
-        .signature {
-            font-size: 1.1rem;
-            margin-bottom: 20px;
-            font-style: italic;
-        }
-
-        .video-wrapper {
-            position: relative;
-            width: 260px;
-            height: 260px;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
-            border: 2px solid rgba(255, 255, 255, 0.3);
-        }
-
-        .meme-video {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#32134f">
+  <title>A Little Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="app">
+    <div class="top-pill">✦ A LITTLE SURPRISE FOR YOU ✦</div>
 
-    <div class="container" id="proposalContainer">
-        <h1>will you marry me?</h1>
-        <h2>(Kritu) kratika</h2>
-        <p style="font-size: 1rem; margin-top: -20px; margin-bottom: 30px;">From: PRASHANT ✉️</p>
-        
-        <div class="btn-container">
-            <button id="yesBtn">Yes 💖</button>
-            <button id="noBtn">No 🥺</button>
-        </div>
-    </div>
+    <section class="screen active" id="welcome">
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <h1>Happy Birthday,<br><span class="name" id="heroName">Bestie</span>! 🎂</h1>
+      <p class="subtitle">A tiny corner of the internet, made with lots of love.</p>
+      <div class="cake-wrap" aria-label="Birthday cake">
+        <div class="cake-emoji">🎂</div>
+        <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
+      </div>
+      <button class="primary" data-next="surprise">Let's begin <span>→</span></button>
+      <p class="tiny">P.S. Make a wish before you continue ✨</p>
+    </section>
 
-    <div class="container hidden" id="successContainer">
-        <div class="success-title">Yay! I knew you'd say YES!</div>
-        <div class="heart-icon">❤️</div>
-        
-        <div class="success-message">
-            You just made me the happiest person alive! I love you so much and I can't wait for everything that comes next for us. 💞
-        </div>
-        <div class="signature">~Prashant</div>
-        
-        <div class="video-wrapper">
-            <video id="memeVideo" class="meme-video" loop playsinline>
-                <source src="video.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-    </div>
+    <section class="screen" id="surprise">
+      <p class="eyebrow">LEVEL 1 · THE BIRTHDAY TEST</p>
+      <h2>Pop the balloons! 🎈</h2>
+      <p class="subtitle">Every balloon is hiding a little birthday message.</p>
+      <div class="balloons" id="balloons">
+        <button class="balloon b1" data-message="You make ordinary days feel special. 💗" aria-label="Pop balloon one">🎈</button>
+        <button class="balloon b2" data-message="Never stop being your wonderfully weird self. ✨" aria-label="Pop balloon two">🎈</button>
+        <button class="balloon b3" data-message="You deserve all the happiness in the world. 🌷" aria-label="Pop balloon three">🎈</button>
+        <button class="balloon b4" data-message="Here's to more memories, laughs and adventures! 🥳" aria-label="Pop balloon four">🎈</button>
+      </div>
+      <p class="message" id="balloonMessage" aria-live="polite">Tap all four balloons to unlock the next surprise.</p>
+      <button class="primary hidden" id="toEnvelope">One more surprise <span>→</span></button>
+    </section>
 
-    <script>
-        const yesBtn = document.getElementById('yesBtn');
-        const noBtn = document.getElementById('noBtn');
-        const proposalContainer = document.getElementById('proposalContainer');
-        const successContainer = document.getElementById('successContainer');
-        const memeVideo = document.getElementById('memeVideo');
+    <section class="screen" id="envelope">
+      <p class="eyebrow">LEVEL 2 · A LETTER FOR YOU</p>
+      <h2>Something is waiting inside…</h2>
+      <p class="subtitle">Tap the envelope to open your letter.</p>
+      <button class="envelope" id="openLetter" aria-label="Open birthday letter">
+        <span class="envelope-back"></span><span class="letter-icon">💌</span><span class="envelope-front"></span>
+      </button>
+      <p class="tiny">Sealed with love ♡</p>
+    </section>
 
-        function moveNoButton() {
-            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth - 40) + 20;
-            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight - 40) + 20;
-            noBtn.style.position = 'fixed';
-            noBtn.style.left = `${x}px`;
-            noBtn.style.top = `${y}px`;
-        }
+    <section class="screen" id="letter">
+      <p class="eyebrow">JUST FOR YOU · WITH LOVE</p>
+      <h2>Dear <span id="letterName">Bestie</span>, 💗</h2>
+      <article class="letter-card">
+        <p id="letterText">Happy Birthday! I hope your day is filled with laughter, little surprises and all the things that make you smile.</p>
+        <p>You deserve the very best—not just today, but every day. Thank you for being you. May this new year bring you beautiful memories, exciting adventures and countless reasons to smile.</p>
+        <p class="signoff">With lots of love,<br><strong>Your best friend ✨</strong></p>
+      </article>
+      <button class="primary" data-next="final">Continue <span>→</span></button>
+    </section>
 
-        noBtn.addEventListener('mouseenter', moveNoButton);
-        noBtn.addEventListener('click', moveNoButton);
-
-        yesBtn.addEventListener('click', () => {
-            proposalContainer.classList.add('hidden');
-            successContainer.classList.remove('hidden');
-            
-            // Starts playing your uploaded video file
-            memeVideo.play().catch(error => {
-                console.log("Playback interaction handler restriction:", error);
-            });
-        });
-    </script>
+    <section class="screen" id="final">
+      <div class="final-icon">🎁</div>
+      <p class="eyebrow">THE END… OR JUST THE BEGINNING?</p>
+      <h2>Keep shining, birthday star!</h2>
+      <p class="subtitle">I hope this little surprise made you smile. Here's to your best year yet. 🥂</p>
+      <div class="final-hearts">♡ ✦ ♡ ✦ ♡</div>
+      <button class="primary" id="replay">Replay the surprise ↻</button>
+    </section>
+    <footer>MADE WITH <span>♥</span> JUST FOR YOU</footer>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
